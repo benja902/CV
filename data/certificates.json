@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "issuer": "CodeLab Academy",
+    "name": "JavaScript Fundamentals",
+    "date": "2023 · ID: CA-2023-001",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-001.png",
+    "pdf": "certificados/pdfs/cert-001.pdf"
+  },
+  {
+    "id": 2,
+    "issuer": "DataNova Institute",
+    "name": "HTML and CSS Professional Layouts",
+    "date": "2024 · ID: DI-2024-002",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-002.png",
+    "pdf": "certificados/pdfs/cert-002.pdf"
+  },
+  {
+    "id": 3,
+    "issuer": "CloudForge School",
+    "name": "Responsive Web Design",
+    "date": "2025 · ID: CS-2025-003",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-003.png",
+    "pdf": "certificados/pdfs/cert-003.pdf"
+  },
+  {
+    "id": 4,
+    "issuer": "PixelMind Studio",
+    "name": "Frontend Developer Essentials",
+    "date": "2026 · ID: PS-2026-004",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-004.png",
+    "pdf": "certificados/pdfs/cert-004.pdf"
+  },
+  {
+    "id": 5,
+    "issuer": "BusinessCore Academy",
+    "name": "Node.js Backend Basics",
+    "date": "2022 · ID: BA-2022-005",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-005.png",
+    "pdf": "certificados/pdfs/cert-005.pdf"
+  },
+  {
+    "id": 6,
+    "issuer": "DevPath Institute",
+    "name": "REST API Development",
+    "date": "2023 · ID: DI-2023-006",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-006.png",
+    "pdf": "certificados/pdfs/cert-006.pdf"
+  },
+  {
+    "id": 7,
+    "issuer": "NovaTech Learning",
+    "name": "Database Foundations",
+    "date": "2024 · ID: NL-2024-007",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-007.png",
+    "pdf": "certificados/pdfs/cert-007.pdf"
+  },
+  {
+    "id": 8,
+    "issuer": "SkillBridge Academy",
+    "name": "MySQL for Developers",
+    "date": "2025 · ID: SA-2025-008",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-008.png",
+    "pdf": "certificados/pdfs/cert-008.pdf"
+  },
+  {
+    "id": 9,
+    "issuer": "CodeLab Academy",
+    "name": "Git and GitHub Workflow",
+    "date": "2026 · ID: CA-2026-009",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-009.png",
+    "pdf": "certificados/pdfs/cert-009.pdf"
+  },
+  {
+    "id": 10,
+    "issuer": "DataNova Institute",
+    "name": "Cloud Computing Introduction",
+    "date": "2022 · ID: DI-2022-010",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-010.png",
+    "pdf": "certificados/pdfs/cert-010.pdf"
+  },
+  {
+    "id": 11,
+    "issuer": "CloudForge School",
+    "name": "Data Analysis with Python",
+    "date": "2023 · ID: CS-2023-011",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-011.png",
+    "pdf": "certificados/pdfs/cert-011.pdf"
+  },
+  {
+    "id": 12,
+    "issuer": "PixelMind Studio",
+    "name": "Business Analytics Fundamentals",
+    "date": "2024 · ID: PS-2024-012",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-012.png",
+    "pdf": "certificados/pdfs/cert-012.pdf"
+  },
+  {
+    "id": 13,
+    "issuer": "BusinessCore Academy",
+    "name": "UI Design Essentials",
+    "date": "2025 · ID: BA-2025-013",
+    "category": "Diseno UX",
+    "thumb": "certificados/thumbs/cert-013.png",
+    "pdf": "certificados/pdfs/cert-013.pdf"
+  },
+  {
+    "id": 14,
+    "issuer": "DevPath Institute",
+    "name": "Creative Portfolio Design",
+    "date": "2026 · ID: DI-2026-014",
+    "category": "Diseno UX",
+    "thumb": "certificados/thumbs/cert-014.png",
+    "pdf": "certificados/pdfs/cert-014.pdf"
+  },
+  {
+    "id": 15,
+    "issuer": "NovaTech Learning",
+    "name": "Cybersecurity Awareness",
+    "date": "2022 · ID: NL-2022-015",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-015.png",
+    "pdf": "certificados/pdfs/cert-015.pdf"
+  },
+  {
+    "id": 16,
+    "issuer": "SkillBridge Academy",
+    "name": "Software Testing Basics",
+    "date": "2023 · ID: SA-2023-016",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-016.png",
+    "pdf": "certificados/pdfs/cert-016.pdf"
+  },
+  {
+    "id": 17,
+    "issuer": "CodeLab Academy",
+    "name": "Agile Project Management",
+    "date": "2024 · ID: CA-2024-017",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-017.png",
+    "pdf": "certificados/pdfs/cert-017.pdf"
+  },
+  {
+    "id": 18,
+    "issuer": "DataNova Institute",
+    "name": "React Components Fundamentals",
+    "date": "2025 · ID: DI-2025-018",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-018.png",
+    "pdf": "certificados/pdfs/cert-018.pdf"
+  },
+  {
+    "id": 19,
+    "issuer": "CloudForge School",
+    "name": "Web Performance Optimization",
+    "date": "2026 · ID: CS-2026-019",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-019.png",
+    "pdf": "certificados/pdfs/cert-019.pdf"
+  },
+  {
+    "id": 20,
+    "issuer": "PixelMind Studio",
+    "name": "Digital Product Strategy",
+    "date": "2022 · ID: PS-2022-020",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-020.png",
+    "pdf": "certificados/pdfs/cert-020.pdf"
+  },
+  {
+    "id": 21,
+    "issuer": "BusinessCore Academy",
+    "name": "JavaScript Fundamentals",
+    "date": "2023 · ID: BA-2023-021",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-021.png",
+    "pdf": "certificados/pdfs/cert-021.pdf"
+  },
+  {
+    "id": 22,
+    "issuer": "DevPath Institute",
+    "name": "HTML and CSS Professional Layouts",
+    "date": "2024 · ID: DI-2024-022",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-022.png",
+    "pdf": "certificados/pdfs/cert-022.pdf"
+  },
+  {
+    "id": 23,
+    "issuer": "NovaTech Learning",
+    "name": "Responsive Web Design",
+    "date": "2025 · ID: NL-2025-023",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-023.png",
+    "pdf": "certificados/pdfs/cert-023.pdf"
+  },
+  {
+    "id": 24,
+    "issuer": "SkillBridge Academy",
+    "name": "Frontend Developer Essentials",
+    "date": "2026 · ID: SA-2026-024",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-024.png",
+    "pdf": "certificados/pdfs/cert-024.pdf"
+  },
+  {
+    "id": 25,
+    "issuer": "CodeLab Academy",
+    "name": "Node.js Backend Basics",
+    "date": "2022 · ID: CA-2022-025",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-025.png",
+    "pdf": "certificados/pdfs/cert-025.pdf"
+  },
+  {
+    "id": 26,
+    "issuer": "DataNova Institute",
+    "name": "REST API Development",
+    "date": "2023 · ID: DI-2023-026",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-026.png",
+    "pdf": "certificados/pdfs/cert-026.pdf"
+  },
+  {
+    "id": 27,
+    "issuer": "CloudForge School",
+    "name": "Database Foundations",
+    "date": "2024 · ID: CS-2024-027",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-027.png",
+    "pdf": "certificados/pdfs/cert-027.pdf"
+  },
+  {
+    "id": 28,
+    "issuer": "PixelMind Studio",
+    "name": "MySQL for Developers",
+    "date": "2025 · ID: PS-2025-028",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-028.png",
+    "pdf": "certificados/pdfs/cert-028.pdf"
+  },
+  {
+    "id": 29,
+    "issuer": "BusinessCore Academy",
+    "name": "Git and GitHub Workflow",
+    "date": "2026 · ID: BA-2026-029",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-029.png",
+    "pdf": "certificados/pdfs/cert-029.pdf"
+  },
+  {
+    "id": 30,
+    "issuer": "DevPath Institute",
+    "name": "Cloud Computing Introduction",
+    "date": "2022 · ID: DI-2022-030",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-030.png",
+    "pdf": "certificados/pdfs/cert-030.pdf"
+  },
+  {
+    "id": 31,
+    "issuer": "NovaTech Learning",
+    "name": "Data Analysis with Python",
+    "date": "2023 · ID: NL-2023-031",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-031.png",
+    "pdf": "certificados/pdfs/cert-031.pdf"
+  },
+  {
+    "id": 32,
+    "issuer": "SkillBridge Academy",
+    "name": "Business Analytics Fundamentals",
+    "date": "2024 · ID: SA-2024-032",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-032.png",
+    "pdf": "certificados/pdfs/cert-032.pdf"
+  },
+  {
+    "id": 33,
+    "issuer": "CodeLab Academy",
+    "name": "UI Design Essentials",
+    "date": "2025 · ID: CA-2025-033",
+    "category": "Diseno UX",
+    "thumb": "certificados/thumbs/cert-033.png",
+    "pdf": "certificados/pdfs/cert-033.pdf"
+  },
+  {
+    "id": 34,
+    "issuer": "DataNova Institute",
+    "name": "Creative Portfolio Design",
+    "date": "2026 · ID: DI-2026-034",
+    "category": "Diseno UX",
+    "thumb": "certificados/thumbs/cert-034.png",
+    "pdf": "certificados/pdfs/cert-034.pdf"
+  },
+  {
+    "id": 35,
+    "issuer": "CloudForge School",
+    "name": "Cybersecurity Awareness",
+    "date": "2022 · ID: CS-2022-035",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-035.png",
+    "pdf": "certificados/pdfs/cert-035.pdf"
+  },
+  {
+    "id": 36,
+    "issuer": "PixelMind Studio",
+    "name": "Software Testing Basics",
+    "date": "2023 · ID: PS-2023-036",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-036.png",
+    "pdf": "certificados/pdfs/cert-036.pdf"
+  },
+  {
+    "id": 37,
+    "issuer": "BusinessCore Academy",
+    "name": "Agile Project Management",
+    "date": "2024 · ID: BA-2024-037",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-037.png",
+    "pdf": "certificados/pdfs/cert-037.pdf"
+  },
+  {
+    "id": 38,
+    "issuer": "DevPath Institute",
+    "name": "React Components Fundamentals",
+    "date": "2025 · ID: DI-2025-038",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-038.png",
+    "pdf": "certificados/pdfs/cert-038.pdf"
+  },
+  {
+    "id": 39,
+    "issuer": "NovaTech Learning",
+    "name": "Web Performance Optimization",
+    "date": "2026 · ID: NL-2026-039",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-039.png",
+    "pdf": "certificados/pdfs/cert-039.pdf"
+  },
+  {
+    "id": 40,
+    "issuer": "SkillBridge Academy",
+    "name": "Digital Product Strategy",
+    "date": "2022 · ID: SA-2022-040",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-040.png",
+    "pdf": "certificados/pdfs/cert-040.pdf"
+  },
+  {
+    "id": 41,
+    "issuer": "CodeLab Academy",
+    "name": "JavaScript Fundamentals",
+    "date": "2023 · ID: CA-2023-041",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-041.png",
+    "pdf": "certificados/pdfs/cert-041.pdf"
+  },
+  {
+    "id": 42,
+    "issuer": "DataNova Institute",
+    "name": "HTML and CSS Professional Layouts",
+    "date": "2024 · ID: DI-2024-042",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-042.png",
+    "pdf": "certificados/pdfs/cert-042.pdf"
+  },
+  {
+    "id": 43,
+    "issuer": "CloudForge School",
+    "name": "Responsive Web Design",
+    "date": "2025 · ID: CS-2025-043",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-043.png",
+    "pdf": "certificados/pdfs/cert-043.pdf"
+  },
+  {
+    "id": 44,
+    "issuer": "PixelMind Studio",
+    "name": "Frontend Developer Essentials",
+    "date": "2026 · ID: PS-2026-044",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-044.png",
+    "pdf": "certificados/pdfs/cert-044.pdf"
+  },
+  {
+    "id": 45,
+    "issuer": "BusinessCore Academy",
+    "name": "Node.js Backend Basics",
+    "date": "2022 · ID: BA-2022-045",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-045.png",
+    "pdf": "certificados/pdfs/cert-045.pdf"
+  },
+  {
+    "id": 46,
+    "issuer": "DevPath Institute",
+    "name": "REST API Development",
+    "date": "2023 · ID: DI-2023-046",
+    "category": "Tecnologia",
+    "thumb": "certificados/thumbs/cert-046.png",
+    "pdf": "certificados/pdfs/cert-046.pdf"
+  },
+  {
+    "id": 47,
+    "issuer": "NovaTech Learning",
+    "name": "Database Foundations",
+    "date": "2024 · ID: NL-2024-047",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-047.png",
+    "pdf": "certificados/pdfs/cert-047.pdf"
+  },
+  {
+    "id": 48,
+    "issuer": "SkillBridge Academy",
+    "name": "MySQL for Developers",
+    "date": "2025 · ID: SA-2025-048",
+    "category": "Desarrollo Web",
+    "thumb": "certificados/thumbs/cert-048.png",
+    "pdf": "certificados/pdfs/cert-048.pdf"
+  },
+  {
+    "id": 49,
+    "issuer": "CodeLab Academy",
+    "name": "Git and GitHub Workflow",
+    "date": "2026 · ID: CA-2026-049",
+    "category": "Ciencia de datos",
+    "thumb": "certificados/thumbs/cert-049.png",
+    "pdf": "certificados/pdfs/cert-049.pdf"
+  },
+  {
+    "id": 50,
+    "issuer": "DataNova Institute",
+    "name": "Cloud Computing Introduction",
+    "date": "2022 · ID: DI-2022-050",
+    "category": "Nube",
+    "thumb": "certificados/thumbs/cert-050.png",
+    "pdf": "certificados/pdfs/cert-050.pdf"
+  }
+]

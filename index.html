@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benjamin Duran — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grid-bg"></div>
+<div class="particles" id="particles"></div>
+
+<nav>
+  <div class="nav-logo">BD</div>
+  <ul class="nav-links">
+    <li><a href="#about">Sobre mí</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Proyectos</a></li>
+    <li><a href="#certifications">Certs</a></li>
+  </ul>
+  <button class="ham" id="ham" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mob-menu">
+  <a href="#about" class="mob-link">Sobre mí</a>
+  <a href="#skills" class="mob-link">Skills</a>
+  <a href="#projects" class="mob-link">Proyectos</a>
+  <a href="#certifications" class="mob-link">Certificaciones</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <p class="hero-tag">&lt; DESARROLLADOR WEB · ING. SISTEMAS &gt;</p>
+      <h1 class="hero-name">Benjamin<br><span>Israel Duran</span></h1>
+      <p class="hero-sub">Estudiante de Ingeniería de Sistemas & Dev Web</p>
+      <div class="typing-wrap"><span class="typing-text" id="typing"></span></div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-p">Ver Proyectos</a>
+        <a href="#certifications" class="btn-s">Certificaciones</a>
+      </div>
+    </div>
+    <!-- PHOTO -->
+    <div class="hero-photo-wrap">
+      <div class="photo-frame">
+        <!-- Orbit rings -->
+        <div class="orbit-ring"><div class="orbit-dot"></div></div>
+        <div class="orbit-ring"><div class="orbit-dot"></div></div>
+        <!-- SVG border frame -->
+        <svg class="frame-svg" viewBox="0 0 340 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Outer glow border -->
+          <path d="M20 2 L320 2 L338 20 L338 360 L320 378 L20 378 L2 360 L2 20 Z" stroke="rgba(0,245,255,0.5)" stroke-width="1" fill="none"/>
+          <path d="M20 2 L320 2 L338 20 L338 360 L320 378 L20 378 L2 360 L2 20 Z" stroke="rgba(0,245,255,0.15)" stroke-width="6" fill="none"/>
+          <!-- Inner border -->
+          <path d="M28 12 L312 12 L328 28 L328 352 L312 368 L28 368 L12 352 L12 28 Z" stroke="rgba(0,245,255,0.3)" stroke-width="0.5" fill="none" stroke-dasharray="8 4"/>
+          <!-- Corner accents -->
+          <line x1="2" y1="20" x2="2" y2="60" stroke="#00f5ff" stroke-width="3"/>
+          <line x1="2" y1="20" x2="42" y2="20" stroke="#00f5ff" stroke-width="3"/>
+          <line x1="338" y1="20" x2="338" y2="60" stroke="#00f5ff" stroke-width="3"/>
+          <line x1="338" y1="20" x2="298" y2="20" stroke="#00f5ff" stroke-width="3"/>
+          <line x1="2" y1="360" x2="2" y2="320" stroke="#00f5ff" stroke-width="3"/>
+          <line x1="2" y1="360" x2="42" y2="360" stroke="#00f5ff" stroke-width="3"/>
+          <line x1="338" y1="360" x2="338" y2="320" stroke="#00f5ff" stroke-width="3"/>
+          <line x1="338" y1="360" x2="298" y2="360" stroke="#00f5ff" stroke-width="3"/>
+          <!-- HUD elements -->
+          <text x="14" y="26" font-family="'Share Tech Mono',monospace" font-size="8" fill="rgba(0,245,255,0.6)" letter-spacing="1">ID:2026</text>
+          <text x="220" y="26" font-family="'Share Tech Mono',monospace" font-size="8" fill="rgba(0,245,255,0.6)" letter-spacing="1">SYS.ACTIVE</text>
+          <text x="14" y="373" font-family="'Share Tech Mono',monospace" font-size="8" fill="rgba(0,245,255,0.6)" letter-spacing="1">PERU//HCO</text>
+          <text x="230" y="373" font-family="'Share Tech Mono',monospace" font-size="8" fill="rgba(0,245,255,0.6)" letter-spacing="1">v2.0.25</text>
+          <!-- Decorative lines -->
+          <line x1="14" y1="40" x2="60" y2="40" stroke="rgba(0,245,255,0.2)" stroke-width="0.5"/>
+          <line x1="280" y1="40" x2="326" y2="40" stroke="rgba(0,245,255,0.2)" stroke-width="0.5"/>
+          <line x1="14" y1="350" x2="60" y2="350" stroke="rgba(0,245,255,0.2)" stroke-width="0.5"/>
+          <line x1="280" y1="350" x2="326" y2="350" stroke="rgba(0,245,255,0.2)" stroke-width="0.5"/>
+        </svg>
+        <!-- PHOTO CONTENT -->
+        <div class="photo-img">
+          <img src="img/cvs.png" alt="Foto de perfil de Benjamin Duran">
+        </div>
+        <!-- Scan line animation -->
+        <div class="photo-scan"></div>
+        <!-- Tag label -->
+        <div class="photo-tag">BENJAMIN DURAN · DEV</div>
+        <!-- Glow -->
+        <div class="photo-glow"></div>
+      </div>
+    </div>
+  </div>
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator">
+    <svg width="20" height="30" viewBox="0 0 20 30"><rect x="7" y="0" width="6" height="16" rx="3" fill="none" stroke="rgba(0,245,255,0.4)" stroke-width="1"/><circle cx="10" cy="6" r="2" fill="rgba(0,245,255,0.6)"><animate attributeName="cy" values="5;12;5" dur="1.8s" repeatCount="indefinite"/></circle><path d="M5 22 L10 28 L15 22" fill="none" stroke="rgba(0,245,255,0.4)" stroke-width="1"/></svg>
+  </div>
+</section>
+<!-- ABOUT -->
+<div class="wrap" id="about">
+  <div class="sh reveal">
+    <span class="snum">// 01</span>
+    <h2 class="stitle">SOBRE MÍ</h2>
+    <div class="sline"></div>
+  </div>
+  <div class="about-grid reveal">
+    <div class="about-text">
+      <p>Hola, soy <strong>Benjamín Israel Duran Nieto</strong> 👾 — estudiante de <strong>Ingeniería de Sistemas</strong> con pasión por construir experiencias digitales que impacten al mundo.</p>
+      <p>Combino los fundamentos sólidos de la ingeniería con la creatividad del <strong>desarrollo web moderno</strong>. Me especializo en aplicaciones web funcionales, rápidas y visualmente poderosas.</p>
+      <p>Siempre explorando nuevas tecnologías, aprendiendo frameworks y resolviendo problemas complejos con código elegante. El futuro es digital — <strong>y lo estoy construyendo</strong>.</p>
+      <div class="about-actions">
+        <a class="btn-s" href="historia.html">Mas acerca de mi</a>
+      </div>
+    </div>
+    <div class="about-stats">
+      <div class="stat-card"><div class="stat-num">2+</div><div class="stat-lbl">AÑOS CODIFICANDO</div></div>
+      <div class="stat-card"><div class="stat-num">10+</div><div class="stat-lbl">PROYECTOS</div></div>
+      <div class="stat-card"><div class="stat-num">5+</div><div class="stat-lbl">TECNOLOGÍAS</div></div>
+      <div class="stat-card"><div class="stat-num">∞</div><div class="stat-lbl">GANAS APRENDER</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div style="background:rgba(0,245,255,.012);position:relative;z-index:1;">
+  <div class="wrap" id="skills">
+    <div class="sh reveal">
+      <span class="snum">// 02</span>
+      <h2 class="stitle">HABILIDADES</h2>
+      <div class="sline"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="sk-cat reveal">
+        <div class="sk-title">FRONTEND</div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">HTML / CSS</span><span class="sk-pct">90%</span></div><div class="sk-bg"><div class="sk-bar" style="width:90%"></div></div></div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">JavaScript</span><span class="sk-pct">80%</span></div><div class="sk-bg"><div class="sk-bar" style="width:80%"></div></div></div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">React.js</span><span class="sk-pct">70%</span></div><div class="sk-bg"><div class="sk-bar" style="width:70%"></div></div></div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">Tailwind CSS</span><span class="sk-pct">75%</span></div><div class="sk-bg"><div class="sk-bar" style="width:75%"></div></div></div>
+      </div>
+      <div class="sk-cat reveal">
+        <div class="sk-title">BACKEND & DB</div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">Node.js</span><span class="sk-pct">65%</span></div><div class="sk-bg"><div class="sk-bar" style="width:65%"></div></div></div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">Python</span><span class="sk-pct">70%</span></div><div class="sk-bg"><div class="sk-bar" style="width:70%"></div></div></div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">MySQL</span><span class="sk-pct">72%</span></div><div class="sk-bg"><div class="sk-bar" style="width:72%"></div></div></div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">Git / GitHub</span><span class="sk-pct">80%</span></div><div class="sk-bg"><div class="sk-bar" style="width:80%"></div></div></div>
+      </div>
+      <div class="sk-cat reveal">
+        <div class="sk-title">INGENIERÍA & OTROS</div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">Algoritmos</span><span class="sk-pct">75%</span></div><div class="sk-bg"><div class="sk-bar" style="width:75%"></div></div></div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">UX / UI Design</span><span class="sk-pct">65%</span></div><div class="sk-bg"><div class="sk-bar" style="width:65%"></div></div></div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">APIs REST</span><span class="sk-pct">70%</span></div><div class="sk-bg"><div class="sk-bar" style="width:70%"></div></div></div>
+        <div class="sk-item"><div class="sk-row"><span class="sk-name">Linux / CLI</span><span class="sk-pct">60%</span></div><div class="sk-bg"><div class="sk-bar" style="width:60%"></div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<div class="wrap" id="projects">
+  <div class="sh reveal">
+    <span class="snum">// 03</span>
+    <h2 class="stitle">PROYECTOS</h2>
+    <div class="sline"></div>
+  </div>
+  <div class="proj-grid">
+    <div class="proj-card reveal"><div class="pc">
+      <div class="pnum">// PROYECTO 01</div>
+      <h3 class="ptitle">E-Commerce App</h3>
+      <p class="pdesc">Tienda online completa con carrito, autenticación de usuarios y panel admin. Diseño responsive moderno.</p>
+      <div class="ptags"><span class="tag">REACT</span><span class="tag">NODE.JS</span><span class="tag">MYSQL</span></div>
+      <div class="plinks"><a href="#" class="plink">Ver demo</a><a href="#" class="plink">GitHub</a></div>
+    </div></div>
+    <div class="proj-card reveal"><div class="pc">
+      <div class="pnum">// PROYECTO 02</div>
+      <h3 class="ptitle">Sistema de Gestión</h3>
+      <p class="pdesc">App web para inventario y empleados con reportes en tiempo real, dashboard interactivo y roles de usuario.</p>
+      <div class="ptags"><span class="tag">JAVASCRIPT</span><span class="tag">PHP</span><span class="tag">SQL</span></div>
+      <div class="plinks"><a href="#" class="plink">Ver demo</a><a href="#" class="plink">GitHub</a></div>
+    </div></div>
+    <div class="proj-card reveal"><div class="pc">
+      <div class="pnum">// PROYECTO 03</div>
+      <h3 class="ptitle">Portfolio Personal</h3>
+      <p class="pdesc">Sitio personal con animaciones CSS avanzadas, diseño cyber/neón y experiencia inmersiva. Totalmente responsive.</p>
+      <div class="ptags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+      <div class="plinks"><a href="#" class="plink">Ver demo</a><a href="#" class="plink">GitHub</a></div>
+    </div></div>
+  </div>
+</div>
+
+<!-- CERTIFICATIONS -->
+<div style="background:rgba(0,245,255,.012);position:relative;z-index:1;">
+  <div class="wrap" id="certifications">
+    <div class="sh reveal">
+      <span class="snum">// 04</span>
+      <h2 class="stitle">CERTIFICACIONES</h2>
+      <div class="sline"></div>
+    </div>
+    <p class="cert-intro reveal">Certificaciones que respaldan mis conocimientos técnicos y demuestran mi compromiso con el aprendizaje continuo.</p>
+    <div class="cert-btn-wrap reveal">
+      <button id="btn-open-certs" class="btn-cert"><span>🏆 VER TODAS MIS CERTIFICACIONES</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">BENJAMIN <span>DURAN</span></div>
+  <div class="footer-tagline">// ING. SISTEMAS · DESARROLLADOR WEB · HUÁNUCO, PERÚ</div>
+  <div class="footer-socials">
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/benaduerra/" class="social-btn ig" target="_blank" rel="noopener noreferrer">
+      <svg class="social-icon" viewBox="0 0 24 24" fill="none">
+        <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+      </svg>
+      Instagram
+    </a>
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/benjamindn.durannieto" class="social-btn fb" target="_blank" rel="noopener noreferrer">
+      <svg class="social-icon" viewBox="0 0 24 24" fill="none">
+        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Facebook
+    </a>
+    <!-- TikTok -->
+    <a href="https://tiktok.com/" class="social-btn tt" target="_blank" rel="noopener noreferrer">
+      <svg class="social-icon" viewBox="0 0 24 24" fill="none">
+        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      TikTok
+    </a>
+  </div>
+  <div class="footer-copy">Diseñado & desarrollado por <span>Benjamin Israel Duran Nieto</span> · 2026</div>
+</footer>
+
+<!-- CERT PAGE -->
+<div id="cert-page">
+  <div class="grid-bg"></div>
+  <header class="cp-head">
+    <div class="cp-title">CERT<span>S</span> &amp; LOGROS</div>
+    <button id="btn-close-certs" class="btn-back">← VOLVER AL PORTFOLIO</button>
+  </header>
+  <div class="cp-body">
+    <p class="cp-desc">// Certificaciones obtenidas a lo largo de mi formación como Ingeniero de Sistemas y Desarrollador Web.</p>
+
+    <!-- Search + Filters -->
+    <div class="cert-controls">
+      <div class="cert-search">
+        <input id="cert-search-input" type="search" placeholder="Buscar certificados..." aria-label="Buscar certificados" />
+      </div>
+      <div class="cert-filters" role="tablist" aria-label="Categorías de certificados">
+        <button class="cert-filter-btn active" data-cat="Todos" aria-pressed="true">Todos</button>
+        <button class="cert-filter-btn" data-cat="Desarrollo Web">Desarrollo Web</button>
+        <button class="cert-filter-btn" data-cat="Diseno UX">Diseno UX</button>
+        <button class="cert-filter-btn" data-cat="Tecnologia">Tecnologia</button>
+        <button class="cert-filter-btn" data-cat="Ciencia de datos">Ciencia de datos</button>
+        <button class="cert-filter-btn" data-cat="Nube">Nube</button>
+      </div>
+    </div>
+
+    <!-- Grid rendered dynamically by scripts.js -->
+    <div class="cert-grid" id="cert-grid" aria-live="polite"></div>
+  </div>
+</div>
+
+<!-- Modal para visualizar certificado -->
+<div id="cert-modal" class="cert-modal" aria-hidden="true">
+  <div class="cert-modal-backdrop" id="cert-modal-backdrop"></div>
+  <div class="cert-modal-panel" role="dialog" aria-modal="true" aria-labelledby="cert-modal-name">
+    <button id="cert-modal-close" class="cert-modal-close" aria-label="Cerrar modal">×</button>
+    <div class="cert-modal-inner">
+      <img id="cert-modal-img" src="" alt="Vista del certificado">
+      <div class="cert-modal-meta">
+        <div id="cert-modal-issuer" class="cert-issuer"></div>
+        <div id="cert-modal-name" class="cert-name"></div>
+        <div id="cert-modal-date" class="cert-date"></div>
+        <a id="cert-modal-open-link" class="cert-modal-open-link" href="#" target="_blank" rel="noopener noreferrer">Ver original</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="scripts.js" defer></script>
+</body>
+</html>
